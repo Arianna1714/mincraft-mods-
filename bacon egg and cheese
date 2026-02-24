@@ -1,0 +1,9 @@
+public static final RegistryObject<Item> CUSTOM_FOOD = ITEMS.register("custom_food",
+    () -> new Item(new Item.Properties()
+        .food(new FoodComponent.Builder()
+            .hunger(7)
+            .saturation(0.6f)
+            .build())));
+
+
+give @p cake[food={nutrition:4,saturation:2,effects:[{effect:{id:"minecraft:regeneration",amplifier:1,duration:200},probability:1.0f}]}] 1
